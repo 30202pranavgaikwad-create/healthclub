@@ -1,0 +1,63 @@
+BODY {
+	MARGIN: 0px; BACKGROUND-COLOR: #f2efe6
+}
+FORM {
+	MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px
+}
+.style2 {
+	FONT-WEIGHT: bold
+}
+.table_outer {
+	BORDER-RIGHT: #ebe5d5 1px solid; BORDER-TOP: #ebe5d5 1px solid; BORDER-LEFT: #ebe5d5 1px solid; BORDER-BOTTOM: #ebe5d5 1px solid
+}
+.body_text {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.body_heading {
+	FONT-SIZE: 12px; COLOR: #788a12; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.footer_text {
+	FONT-SIZE: 10px; COLOR: #5d6265; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.top_nav {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.top_nav:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.nav_bottom {
+	BORDER-BOTTOM: #e0e0e0 1px solid
+}
+.brd_crumbs {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #446403; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.brd_crumbs :hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #446403; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.brd_crumbs_static {
+	FONT-WEIGHT: normal; FONT-SIZE: 10px; COLOR: #446403; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.nav_links {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #518000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.nav_links:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #5d6265; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.nav_links_static {
+	FONT-SIZE: 12px; COLOR: #5d6265; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.main_heading {
+	FONT-WEIGHT: bold; FONT-SIZE: 13px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.sub_heading {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.bottom_links {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; CURSOR: pointer; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.bottom_links:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; CURSOR: pointer; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.bottom_links_static {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}

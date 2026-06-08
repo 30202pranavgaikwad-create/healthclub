@@ -1,0 +1,9 @@
+.resource_links {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; CURSOR: pointer; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.resource_links:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; CURSOR: pointer; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.resource_links_static {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}

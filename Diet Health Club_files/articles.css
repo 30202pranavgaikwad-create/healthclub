@@ -1,0 +1,33 @@
+.text {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.article {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #366b7d; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.login_table {
+	BORDER-RIGHT: #e0e0e0 1px solid; BORDER-TOP: #e0e0e0 1px solid; FONT-WEIGHT: normal; FONT-SIZE: 11px; BACKGROUND: #ffffff; BORDER-LEFT: #e0e0e0 1px solid; COLOR: #4f5233; BORDER-BOTTOM: #e0e0e0 1px solid; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.tbl_header {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; BACKGROUND: #ebe5d5; COLOR: #817e7e; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.asterisk {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #ff2400; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.art_subject {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.links {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: underline
+}
+.links:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.smalltext {
+	FONT-WEIGHT: normal; FONT-SIZE: 13px; COLOR: #ffffff; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.err {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #ff2400; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.art_subject {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #366b7d; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
